@@ -2,4 +2,5 @@
 
 ## Welcome to the RoboGoalie wiki!
 
-December 6, 2015: We ordered parts!!!
+Please visit our webpage at:
+http://nkjassal.github.io/RoboGoalie
