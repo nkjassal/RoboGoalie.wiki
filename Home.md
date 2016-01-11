@@ -1,14 +1,17 @@
 ![](http://www.build18.org/images/build18logo.png)
 
-# Welcome to the RoboGoalie wiki!
+# Welcome to the RoboGoalie Wiki
 
-## Team Members
+### Team Members
 
 [Neil Jassal](http://build18.herokuapp.com/garage/profile/njassal/), [Don Zheng](http://build18.herokuapp.com/garage/profile/zhaodonz/), [Erin Hsi](http://build18.herokuapp.com/garage/profile/ehsi/), [Anna Bandecca](http://build18.herokuapp.com/garage/profile/abandecc/)
 
-## Project Description
+## A Robotic Air Hockey Opponent
+### Project Description
 
-## Parts List
+This project is a game of air hockey with a human facing off against a robot player. The robot, mounted on top of the air hockey "table", will block and return a puck launched by the human player. Computer vision is utilized to compute the trajectory of the incoming puck in real-time, while a motor-operated paddle deflects the ball.
+
+### Parts List
 
 | Part | Description | Quantity | Price per Unit ($) | Total Price ($) |
 | :--: |:-----------:| :-------:| :----------------: | :-------------: |
@@ -44,23 +47,39 @@
 | [Camera Mount Bracket](http://www.mcmaster.com/#47065t216/=1045mxs) | Camera | 1 | 5.51 | 5.51 |
 | [Stepper Motor 2.1V 1A](http://amzn.to/1PJSMMw) | For moving the paddle | 1 | 23.99 | 23.99 |
 
-== Project Design ==
+### Project Design
 
-=== Technical Design ===
 
-== Build Week 2016 Progress ==
 
-=== Day 0: Sunday, January 10 ===
+### Technical Design
 
-<blockquote>
-*Received and inventoried all parts
-** Found discrepancy between the Quad Alphanumeric Display that we ordered
-** Actually received Monochrome LCD Display instead
-*Soldered terminal blocks and GPI headers onto Raspberry Pi Motor HAT
-*Ensured all electronics were in working condition
-** Tested codes for camera and motor
-</blockquote>
 
+
+## Build Week 2016 Progress
+### Day 0: Sunday, January 10
+
+* Received and inventoried all parts
+> * Found discrepancy between the Quad Alphanumeric Display that we ordered
+> * Actually received Monochrome LCD Display instead
+
+* Soldered terminal blocks and GPI headers onto Raspberry Pi Motor HAT
+
+* Ensured all electronics were in working condition
+> * Tested codes for camera and motor
+
+### Day 1: Monday, January 11
+
+### Day 2: Tuesday, January 12
+
+### Day 3: Wednesday, January 13
+
+### Day 4: Thursday, January 14
+
+### Day 5: Friday, January 15
+
+## Build18 Information
+
+Build18 is an engineering "hardware hack-a-thon" run through Carnegie Mellon University's Electrical and Computer Engineering (ECE) Department by undergraduate students where students work on a whole range of projects. Builders have one week during the specified Build Week to put together their project before the final Build18 Demo Day. Build Week 2016 spans from January 11-15; Demo Day is January 15, 2016 from 2-5pm in Wiegand Gym at Carnegie Mellon University.
 
 Please visit our webpage at:
 http://nkjassal.github.io/RoboGoalie
