@@ -1,117 +1,48 @@
 ![](http://www.build18.org/images/build18logo.png)
 
-## Welcome to the RoboGoalie wiki!
+# Welcome to the RoboGoalie wiki!
 
-== Team Members ==
+## Team Members
 
 [Neil Jassal](http://build18.herokuapp.com/garage/profile/njassal/), [Don Zheng](http://build18.herokuapp.com/garage/profile/zhaodonz/), [Erin Hsi](http://build18.herokuapp.com/garage/profile/ehsi/), [Anna Bandecca](http://build18.herokuapp.com/garage/profile/abandecc/)
 
-== Project Description ==
+## Project Description
 
-== Parts List ==
+## Parts List
 
-{| class="wikitable sortable"
-|-
-! Part
-! Description
-! Quantity
-! Price per Unit ($)
-! Total Price ($)
-! Link
-|-
-| USB 2.0 Extension Cable
-| More wire to mount webcam
-| 1
-| 5.00
-| 5.00
-| [http://amzn.to/1N2corw]
-|-
-| Playstation Eye
-| Detecting game components
-| 1
-| 7.98
-| 7.98
-| [http://amzn.to/1XFJjoC]
-|-
-| Rpi Motor Controller
-| For controlling the stepper motor
-| 1
-| 22.50
-| 22.50
-| [http://bit.ly/1zLrkWN]
-|-
-| Female 2.1mm to Screw Power Adapter
-| For powering motor controller
-| 1
-| 2.39
-| 2.39
-| [http://amzn.to/1lWzHKm]
-|-
-| 12V 5A switching power supply
-| For powering motor controller
-| 1
-| 24.95
-| 24.95
-| [http://bit.ly/1NOfQtp]
-|-
-| Brass Standoffs for PI HATs
-| Standoffs for motor controller (2 preferred, 1 is fine)
-| 2
-| 0.75
-| 1.50
-| [http://bit.ly/1NxTxWL]
-|-
-| Molex to wire adapter
-| For powering motor controller
-| 1
-| 1.85
-| 1.85
-| [http://amzn.to/1YQLojU]
-|-
-| Pi Cobbler
-| For using GPIO pins on breadboard
-| 1
-| 6.95
-| 6.95
-| [http://bit.ly/1tnbdui]
-|-
-| Alphanumeric Display
-| For displaying score
-| 1
-| 13.95
-| 13.95
-| [https://www.adafruit.com/products/1911]
-|-
-| Metal Casters
-| For making sure the puck moves
-| 3
-| 1.99
-| 5.97
-| [http://bit.ly/1jGjmrv]
-|-
-| Tabletop Turbo Soccer
-| Air Hockey puck
-| 1
-| 5.99
-| 5.99
-| [http://amzn.to/1lWw734]
-|-
-| Colored Masking Tape
-| To make things different color
-| 1
-| 7.43
-| 7.43
-| [http://amzn.to/1XKYimv]
-|-
-| Push solenoid 
-| For hitting the puck back
-| 1
-| 14.95
-| 14.95
-| [http://bit.ly/1NaZEwo]
-|-
-
-|}
+| Part | Description | Quantity | Price per Unit ($) | Total Price ($) |
+| :--: |:-----------:| :-------:| :----------------: | :-------------: |
+| [USB 2.0 Extension Cable](http://amzn.to/1N2corw) | More wire to mount webcam | 1 | 5.00 | 5.00 |
+| [Playstation Eye](http://amzn.to/1XFJjoC) | Detecting game components | 1 | 7.98 | 7.98 | 
+| [Rpi Motor Controller](http://bit.ly/1zLrkWN) | For controlling the stepper motor | 1 | 22.50 | 22.50 |
+| [Female 2.1mm to Screw Power Adapter](http://amzn.to/1lWzHKm) | For powering motor controller | 1 | 2.39 | 2.39 |
+| [12V 5A switching power supply](http://bit.ly/1NOfQtp) | For powering motor controller | 1 | 24.95 | 24.95 |
+| [Brass Standoffs for PI HATs](http://bit.ly/1NxTxWL) | Standoffs for motor controller | 2 | 0.75 | 1.50 |
+| [Molex to Wire Adapter](http://amzn.to/1YQLojU) | For powering motor controller | 1 | 1.85 | 1.85 |
+| [Pi Cobbler](http://bit.ly/1tnbdui) | For using GPIO pins on breadboard | 1 | 6.95 | 6.95 |
+| [Alphanumeric Display](https://www.adafruit.com/products/1911) | For displaying score | 1 | 13.95 | 13.95 |
+| [Metal Casters](http://bit.ly/1jGjmrv)| For making sure the puck moves | 3 | 1.99 | 5.97 |
+| [Tabletop Turbo Soccer](http://amzn.to/1lWw734) | Air Hockey Puck | 1 | 5.99 | 5.99 |
+| [Colored Masking Tape](http://amzn.to/1XKYimv) | To make things different color | 1 | 7.43 | 7.43 |
+| [Push Solenoid](http://bit.ly/1NaZEwo) | For hitting the puck back | 1 | 14.95 | 14.95 |
+| [Stepper Motor 4V 1.2A](http://bit.ly/1Qn73xg) | For moving the paddle | 1 | 19.95 |19.95 |
+| [NEMA17 Fan](http://amzn.com/B00I50GAZG) | Keeping the motor cool | 1 | 1.95 | 1.95 |
+| [T-Nut](http://amzn.com/B00T6J4Y5I) | Attaching to frame | 1 | 6.25 | 6.25 |
+| [Sliding Bearing (carriage)](http://www.mcmaster.com/#6723k11/=1043ppv) | Moving paddle | 1 | 6.26 | 6.26 |
+| [Guide Rail (500mm long, 27mm wide)](http://www.mcmaster.com/#6723k2/=1043rre) | Moving paddle | 1 | 30.00 | 30.00 |
+| [Aluminum T-slot Frame 30x30 (2 ft)](http://www.mcmaster.com/#5537t97/=1043rlv) | Frame | 1 | 9.47 | 9.47 |
+| [MXL Pulley 40 tooth](http://www.mcmaster.com/#1375k51/=1043s5l) | Linear actuator | 2 | 13.02 | 26.04 |
+| [Sleeve Bearing](http://www.mcmaster.com/#6658k43/=1043swg) | Pulley | 1 | 5.81 | 5.81 |
+| [Flanged Bearing (5mm)](http://www.mcmaster.com/#6659k66/=1044t4o) | Motor shaft | 1 | 1.82 | 1.82 |
+| [Flanged Bearing (1/4 shaft)](http://www.mcmaster.com/#1677k1/=1044thj) | Idler shaft | 2 | 0.88 | 1.76 |
+| [Aluminum Plate Stock](http://www.mcmaster.com/#89015k231/=104534e) | Connectors | 1 | 11.42 | 11.42 |
+| [ABS (black, 1 ft long)](http://www.mcmaster.com/#8712k191/=10453gb) | Housings | 1 | 10.30 | 10.30 |
+| [Sleeve Bearing](http://www.mcmaster.com/#6389k113/=10454bd) | Paddle Support | 2 | 0.64 | 1.28 |
+| [Flanged Bearing (1/8 shaft)](http://www.mcmaster.com/#2827n1/=10454ot) | Solenoid Mount | 1 | 3.08 | 3.08 |
+| [Flanged Bearing (1/4 shaft)](http://www.mcmaster.com/#2827n3/=10454yd) | Paddle Support | 2 | 3.32 | 6.64 |
+| [Timing Belt](http://www.mcmaster.com/#1679k684/=1045arp) | Linear Actuator | 2 | 5.10 | 10.20 |
+| [Camera Mount Bracket](http://www.mcmaster.com/#47065t216/=1045mxs) | Camera | 1 | 5.51 | 5.51 |
+| [Stepper Motor 2.1V 1A](http://amzn.to/1PJSMMw) | For moving the paddle | 1 | 23.99 | 23.99 |
 
 == Project Design ==
 
