@@ -11,6 +11,8 @@
 
 This project is a game of air hockey with a human facing off against a robot player. The robot, mounted on top of the air hockey "table", will block and return a puck launched by the human player. Computer vision is utilized to compute the trajectory of the incoming puck in real-time, while a motor-operated paddle deflects the ball.
 
+Our initial design came from the simple idea of having a robot blocking/hitting a ball back to a person. From this, the air hockey idea was elaborated upon and more research was conducted to get the specificities to put the idea into actuality. From our research, one other person has done a similar project using a 3D printer for parts. [http://jjrobots.com/air-hockey-robot-a-3d-printer-hack/] We used this as a good reference on how to implement our own designs.
+
 ### Parts List
 
 | Part | Description | Quantity | Price per Unit ($) | Total Price ($) |
@@ -48,10 +50,10 @@ This project is a game of air hockey with a human facing off against a robot pla
 | [Stepper Motor 2.1V 1A](http://amzn.to/1PJSMMw) | For moving the paddle | 1 | 23.99 | 23.99 |
 
 ### Project Design
+All code and SolidWorks Schematics are uploaded to GitHub: 
+https://github.com/nkjassal/RoboGoalie
 
-
-
-### Technical Design
+#### Technical Design
 
 
 
@@ -77,9 +79,14 @@ This project is a game of air hockey with a human facing off against a robot pla
 
 ### Day 5: Friday, January 15
 
+
+***
+
 ## Build18 Information
 
 Build18 is an engineering "hardware hack-a-thon" run through Carnegie Mellon University's Electrical and Computer Engineering (ECE) Department by undergraduate students where students work on a whole range of projects. Builders have one week during the specified Build Week to put together their project before the final Build18 Demo Day. Build Week 2016 spans from January 11-15; Demo Day is January 15, 2016 from 2-5pm in Wiegand Gym at Carnegie Mellon University.
+
+***
 
 Please visit our webpage at:
 http://nkjassal.github.io/RoboGoalie
