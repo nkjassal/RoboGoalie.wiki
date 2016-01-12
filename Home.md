@@ -60,9 +60,9 @@ https://github.com/nkjassal/RoboGoalie
 ## Build Week 2016 Progress
 ### Day 0: Sunday, January 10
 
-<img align="right" src="http://i.imgur.com/58VMeJ6.jpg" width="350">
+<img align="float: right" src="http://i.imgur.com/58VMeJ6.jpg" width="350">
 
-* Received and inventoried all parts <img align="right" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
+* Received and inventoried all parts <img align="float: right" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
 > * Found discrepancy between the Quad Alphanumeric Display that we ordered
 > * Actually received Monochrome LCD Display instead
 
@@ -72,12 +72,12 @@ https://github.com/nkjassal/RoboGoalie
 > * Tested codes for camera and motor
 
 * Continued CADing final designs for the frame and robot
-<img align="center" src="http://i.imgur.com/kK6G4bt.png" width=610>
+<img align="float: center" src="http://i.imgur.com/kK6G4bt.png" width=610>
 
 ***
 
 ### Day 1: Monday, January 11
-<img align="right" src="http://i.imgur.com/aTJZ0h3.jpg" width=300>
+<img align="float: right" src="http://i.imgur.com/aTJZ0h3.jpg" width=300>
 * Setup and continued testing motor codes on Raspberry Pi
 
 * Worked on configuring camera code to run on Raspberry Pi
