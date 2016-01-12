@@ -109,7 +109,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 * Still trying to get the motor code to work on the Raspberry Pi
 > * Pi recognizes the HAT, but motor does not work
 > * Trying to run different code to make the motor run
-> > * started to make sounds at 18:36
+> * Motor started to make sounds after running example code that was provided by Adafruit
 
 * Still working on getting the camera code to operate properly
 > * Camera is operational, however it does not run when in open CV
