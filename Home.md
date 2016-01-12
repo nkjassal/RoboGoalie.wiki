@@ -61,6 +61,7 @@ https://github.com/nkjassal/RoboGoalie
 ### Day 0: Sunday, January 10
 
 <img align="right" src="http://i.imgur.com/58VMeJ6.jpg" width="350">
+
 <img align="right" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
 
 * Received and inventoried all parts
