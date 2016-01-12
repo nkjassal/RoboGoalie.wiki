@@ -95,8 +95,11 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 * Continued finalizing the design models for the frame and robot
 > * No access to machine shop during open hours today due to limited time from classes schedules
 
-***Unfortunately, the Raspberry Pi burnt out and overheats upon power on
-***We are currently trying to find a replacement Raspberry Pi, but our back up is to use Arduino if we cannot find a new Pi.
+**Unfortunately, the Raspberry Pi burnt out and overheats upon power on.**
+
+**We are currently trying to find a replacement Raspberry Pi.**
+
+**Our back up is to use Arduino if we cannot find a new Pi.**
 
 ***
 ### Day 2: Tuesday, January 12
