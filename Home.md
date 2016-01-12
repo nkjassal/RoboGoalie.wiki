@@ -104,6 +104,20 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 ***
 ### Day 2: Tuesday, January 12
 
+**Like a phoenix, the Pi that supposedly burnt out has resurrected and still somewhat works.
+
+* Still trying to get the motor code to work on the Raspberry Pi
+> * Pi recognizes the HAT, but motor does not work
+> * Trying to run different code to make the motor run
+>> * started to make sounds at 18:36
+
+* Still working on getting the camera code to operate properly
+> * Camera is operational, however it does not run when in open CV
+
+* Started machining parts for frame/robot
+> * Cut out most of the shapes for each individual part
+> * Squared two blocks for the housing for the pulleys (outer structure)
+
 ***
 ### Day 3: Wednesday, January 13
 
