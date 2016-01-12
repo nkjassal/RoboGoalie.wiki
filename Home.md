@@ -110,6 +110,8 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Pi recognizes the HAT, but motor does not work
 > * Trying to run different code to make the motor run
 > * Motor started to make sounds after running example code that was provided by Adafruit
+> * **Motor started to move after moving the wires into a different chip**
+> * One of the chips (Motor H-bridge 1 and 2) on the Pi burnt out when we had trouble the first time, which was why the motor did not run at first
 
 * Still working on getting the camera code to operate properly
 > * Camera is operational, however it does not run when in open CV
