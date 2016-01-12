@@ -55,10 +55,13 @@ https://github.com/nkjassal/RoboGoalie
 
 #### Technical Design
 
-
+***
 
 ## Build Week 2016 Progress
 ### Day 0: Sunday, January 10
+
+<img align="right" src="http://i.imgur.com/58VMeJ6.jpg" width="350">
+<img align="center" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
 
 * Received and inventoried all parts
 > * Found discrepancy between the Quad Alphanumeric Display that we ordered
@@ -66,18 +69,37 @@ https://github.com/nkjassal/RoboGoalie
 
 * Soldered terminal blocks and GPI headers onto Raspberry Pi Motor HAT
 
-![Don soldering HAT](http://imgur.com/Km07GTp)
-
 * Ensured all electronics were in working condition
 > * Tested codes for camera and motor
 
+* Continued CADing final designs for the frame and robot
+<img align="center" src="http://i.imgur.com/kK6G4bt.png" width=610>
+
+
+<img align="right" src="http://i.imgur.com/aTJZ0h3.jpg" width=300>
+
+***
+
 ### Day 1: Monday, January 11
 
+* Setup and continued testing motor codes on Raspberry Pi
+
+* Worked on configuring camera code to run on Raspberry Pi
+
+* Continued finalizing the design models for the frame and robot
+> * No access to machine shop during open hours today due to limited time from classes schedules
+
+***
 ### Day 2: Tuesday, January 12
 
+***
 ### Day 3: Wednesday, January 13
 
+***
+
 ### Day 4: Thursday, January 14
+
+***
 
 ### Day 5: Friday, January 15
 
@@ -86,7 +108,11 @@ https://github.com/nkjassal/RoboGoalie
 
 ## Build18 Information
 
-Build18 is an engineering "hardware hack-a-thon" run through Carnegie Mellon University's Electrical and Computer Engineering (ECE) Department by undergraduate students where students work on a whole range of projects. Builders have one week during the specified Build Week to put together their project before the final Build18 Demo Day. Build Week 2016 spans from January 11-15; Demo Day is January 15, 2016 from 2-5pm in Wiegand Gym at Carnegie Mellon University.
+Build18 is an engineering "hardware hack-a-thon" run through Carnegie Mellon University's Electrical and Computer Engineering (ECE) Department by undergraduate students where students work on a whole range of projects. Builders have one week during the specified Build Week to put together their project before the final Build18 Demo Day. 
+
+Build Week 2016 spans from January 11-15
+
+Demo Day is January 15, 2016 from 2-5pm in Wiegand Gym at Carnegie Mellon University
 
 ***
 
