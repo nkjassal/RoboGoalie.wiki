@@ -75,13 +75,10 @@ https://github.com/nkjassal/RoboGoalie
 * Continued CADing final designs for the frame and robot
 <img align="center" src="http://i.imgur.com/kK6G4bt.png" width=610>
 
-
-<img align="right" src="http://i.imgur.com/aTJZ0h3.jpg" width=300>
-
 ***
 
 ### Day 1: Monday, January 11
-
+<img align="right" src="http://i.imgur.com/aTJZ0h3.jpg" width=300>
 * Setup and continued testing motor codes on Raspberry Pi
 
 * Worked on configuring camera code to run on Raspberry Pi
