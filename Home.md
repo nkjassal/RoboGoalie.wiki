@@ -104,7 +104,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 ***
 ### Day 2: Tuesday, January 12
 
-**Like a phoenix, the Pi that supposedly burnt out has resurrected and still somewhat works.
+**Like a phoenix, the Pi that supposedly burnt out has resurrected and still somewhat works.**
 
 * Still trying to get the motor code to work on the Raspberry Pi
 > * Pi recognizes the HAT, but motor does not work
