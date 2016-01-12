@@ -59,8 +59,9 @@ https://github.com/nkjassal/RoboGoalie
 
 ## Build Week 2016 Progress
 ### Day 0: Sunday, January 10
-
-<img align="float: right" src="http://i.imgur.com/58VMeJ6.jpg" width="350">
+<span align="right">
+  <img src="http://i.imgur.com/58VMeJ6.jpg" width="350"/>
+</span>
 
 * Received and inventoried all parts <img align="float: right" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
 > * Found discrepancy between the Quad Alphanumeric Display that we ordered
@@ -72,7 +73,9 @@ https://github.com/nkjassal/RoboGoalie
 > * Tested codes for camera and motor
 
 * Continued CADing final designs for the frame and robot
-<img align="float: center" src="http://i.imgur.com/kK6G4bt.png" width=610>
+<span align="right">
+  <img src="http://i.imgur.com/kK6G4bt.png" width=610>
+</span>
 
 ***
 
