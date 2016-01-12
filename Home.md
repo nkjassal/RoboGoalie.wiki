@@ -66,10 +66,8 @@ https://github.com/nkjassal/RoboGoalie
 > * Found discrepancy between the Quad Alphanumeric Display that we ordered
 > * Actually received Monochrome LCD Display instead
 
-<img align="center" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
-
 * Soldered terminal blocks and GPI headers onto Raspberry Pi Motor HAT
-
+<img align="center" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
 * Ensured all electronics were in working condition
 > * Tested codes for camera and motor
 
