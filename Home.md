@@ -66,6 +66,8 @@ https://github.com/nkjassal/RoboGoalie
 
 * Soldered terminal blocks and GPI headers onto Raspberry Pi Motor HAT
 
+![Don soldering HAT](http://imgur.com/Km07GTp)
+
 * Ensured all electronics were in working condition
 > * Tested codes for camera and motor
 
