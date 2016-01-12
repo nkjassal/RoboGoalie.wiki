@@ -62,7 +62,8 @@ https://github.com/nkjassal/RoboGoalie
 <span align="right">
   <img src="http://i.imgur.com/58VMeJ6.jpg" width="350"/>
 </span>
-<img align="float: right" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
+
+<img align="right" src="http://i.imgur.com/X7aO0tc.jpg" width="400">
 
 * Received and inventoried all parts 
 > * Found discrepancy between the Quad Alphanumeric Display that we ordered
