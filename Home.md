@@ -123,11 +123,10 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Cut out most of the shapes for each individual part
 > * Squared two blocks for the housing for the pulleys (outer structure)
 
+* Still working on getting the camera code to operate properly 
 <div align="right">
   <img src="http://i.imgur.com/qBtGA7g.jpg" width="300">
 </div>
-
-* Still working on getting the camera code to operate properly 
 > * Camera is operational, however it does not run when in Open CV
 > * Decided to use a different camera than one purchased because it has a faster frame rate
 
