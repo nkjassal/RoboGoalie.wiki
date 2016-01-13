@@ -123,7 +123,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Cut out most of the shapes for each individual part
 > * Squared two blocks for the housing for the pulleys (outer structure)
 
-<div style="float: right">
+<div align="float: right">
   <img src="http://i.imgur.com/qBtGA7g.jpg" width="300">
 </div>
 
