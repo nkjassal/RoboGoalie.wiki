@@ -123,6 +123,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 
 * Still working on getting the camera code to operate properly
 > * Camera is operational, however it does not run when in Open CV
+> * Decided to use a different camera than one purchased because it has a faster frame rate
 
 <p align="center">
   <img src="http://i.imgur.com/xt9UtMJ.jpg" width="350"/>
