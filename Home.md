@@ -109,7 +109,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 <img align="right" src="http://i.imgur.com/wRLIVKp.jpg" width=300>
 
 <span align="center">
-  <img src="http://i.imgur.com/puPQo31.gif" width=610>
+  <img <a href="https://imgflip.com/gif/x9m6j"><img src="https://i.imgflip.com/x9m6j.gif" title="made at imgflip.com"/></a>" width=610>
 </span>
 
 * Still trying to get the motor code to work on the Raspberry Pi
