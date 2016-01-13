@@ -126,8 +126,11 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Camera is operational, however it does not run when in Open CV
 > * Decided to use a different camera than one purchased because it has a faster frame rate
 
-<p align="center">
-  <img src="http://i.imgur.com/xt9UtMJ.jpg" width="350"/> <img src="http://i.imgur.com/xXeqLLY.jpg" width="350"/>
+<p align="left">
+  <img src="http://i.imgur.com/xt9UtMJ.jpg" width="350"/>
+</p>
+<p align="right">
+  <img src="http://i.imgur.com/xXeqLLY.jpg" width="350"/>
 </p>
 
 ***
