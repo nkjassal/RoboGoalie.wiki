@@ -57,8 +57,12 @@ https://github.com/nkjassal/RoboGoalie
 
 Here is the goal of our initial vision code. We want to be able to detect the different pucks, which are represented by different colored circles. Based on the position of the incoming "pucks" our robot goalie will predict the trajectory of the pucks and react accordingly to block the puck from the goal.
 
-![Without Vision Algorithm Code](http://i.giphy.com/W7dbMS86cEVyw.gif)
-![With Vision Algorithm Code](http://i.giphy.com/wxQCPVNUtfJpC.gif)
+<p align="center">
+  <img src="http://i.giphy.com/W7dbMS86cEVyw.gif">
+</p>
+<p align="center">
+  <img src="http://i.giphy.com/wxQCPVNUtfJpC.gif">
+</p>
 
 ***
 
@@ -108,7 +112,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 
 <img align="right" src="http://i.imgur.com/wRLIVKp.jpg" width=300>
 <div align="center">
-  <img href="https://imgflip.com/gif/x9m6j"><img src="https://i.imgflip.com/x9m6j.gif" title="made at imgflip.com"/></
+  <img href="https://imgflip.com/gif/x9m6j"><img src="https://i.imgflip.com/x9m6j.gif">
 </div>
 * Still trying to get the motor code to work on the Raspberry Pi
 > * Pi recognizes the HAT, but motor does not work
