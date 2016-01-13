@@ -127,6 +127,8 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Camera is operational, however it does not run when in Open CV <img src="http://i.imgur.com/qBtGA7g.jpg" width="300">
 > * Decided to use a different camera than one purchased because it has a faster frame rate
 
+* Setup communication between Pi and computer through Ethernet using Python's socket library
+
 <figure class="half">
   <img src="http://i.imgur.com/xt9UtMJ.jpg" width="300"/>
   <img src="http://i.imgur.com/xXeqLLY.jpg" width="300"/>
