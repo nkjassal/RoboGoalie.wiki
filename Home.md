@@ -108,11 +108,10 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 
 **Like a phoenix, the Pi that supposedly burnt out has resurrected and still somewhat works.**
 
-<span align="right">
-  <img src="http://i.imgur.com/wRLIVKp.jpg" width=250/>
-</span>
-  
-<img src="http://i.imgur.com/VsnNFAH.jpg" width="300">
+<figure class="half">
+  <img src="http://i.imgur.com/VsnNFAH.jpg" width=300>
+  <img src="http://i.imgur.com/ZcmE1To.jpg" width=200>
+</figure>
 
 <div align="center">
   <img href="https://imgflip.com/gif/x9m6j"><img src="https://i.imgflip.com/x9m6j.gif">
