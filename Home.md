@@ -122,6 +122,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 * Started machining parts for frame/robot
 > * Cut out most of the shapes for each individual part
 > * Squared two blocks for the housing for the pulleys (outer structure)
+
 <div>
 <img src="http://i.imgur.com/qBtGA7g.jpg" width="300">
 </div>
