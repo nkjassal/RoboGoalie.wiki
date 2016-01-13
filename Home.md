@@ -115,11 +115,11 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * **Motor started to move after moving the wires into a different chip**
 > * One of the chips (Motor H-bridge 1 and 2) on the Pi burnt out when we had trouble the first time, which was why the motor did not run at first
 
+*
 
-
-<p align="center">
+<div align="center">
   <img href="https://imgflip.com/gif/x9m6j"><img src="https://i.imgflip.com/x9m6j.gif" title="made at imgflip.com"/></
-</p>
+</div>
 
 
 * Started machining parts for frame/robot
