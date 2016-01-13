@@ -124,11 +124,12 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Squared two blocks for the housing for the pulleys (outer structure)
 
 * Still working on getting the camera code to operate properly 
+> * Camera is operational, however it does not run when in Open CV
+> * Decided to use a different camera than one purchased because it has a faster frame rate
+
 <div align="right">
   <img src="http://i.imgur.com/qBtGA7g.jpg" width="300">
 </div>
-> * Camera is operational, however it does not run when in Open CV
-> * Decided to use a different camera than one purchased because it has a faster frame rate
 
 <figure class="half">
   <img src="http://i.imgur.com/xt9UtMJ.jpg" width="300"/>
