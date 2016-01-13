@@ -58,10 +58,7 @@ https://github.com/nkjassal/RoboGoalie
 Here is the goal of our initial vision code. We want to be able to detect the different pucks, which are represented by different colored circles. Based on the position of the incoming "pucks" our robot goalie will predict the trajectory of the pucks and react accordingly to block the puck from the goal.
 
 <p align="center">
-  <img src="http://i.giphy.com/W7dbMS86cEVyw.gif">
-</p>
-<p align="center">
-  <img src="http://i.giphy.com/wxQCPVNUtfJpC.gif">
+  <img src="http://i.giphy.com/W7dbMS86cEVyw.gif"> <img src="http://i.giphy.com/wxQCPVNUtfJpC.gif">
 </p>
 
 ***
@@ -125,13 +122,12 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Cut out most of the shapes for each individual part
 > * Squared two blocks for the housing for the pulleys (outer structure)
 
-* Still working on getting the camera code to operate properly <img src="http://i.imgur.com/qBtGA7g.jpg">
+* Still working on getting the camera code to operate properly <img src="http://i.imgur.com/qBtGA7g.jpg" width="300">
 > * Camera is operational, however it does not run when in Open CV
 > * Decided to use a different camera than one purchased because it has a faster frame rate
 
 <p align="center">
-  <img src="http://i.imgur.com/xt9UtMJ.jpg" width="350"/>
-  <img src="http://i.imgur.com/xXeqLLY.jpg" width="350"/>
+  <img src="http://i.imgur.com/xt9UtMJ.jpg" width="350"/> <img src="http://i.imgur.com/xXeqLLY.jpg" width="350"/>
 </p>
 
 ***
