@@ -106,6 +106,8 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 
 **Like a phoenix, the Pi that supposedly burnt out has resurrected and still somewhat works.**
 
+<img align="right" src="http://i.imgur.com/wRLIVKp.jpg" width=300>
+
 * Still trying to get the motor code to work on the Raspberry Pi
 > * Pi recognizes the HAT, but motor does not work
 > * Trying to run different code to make the motor run
