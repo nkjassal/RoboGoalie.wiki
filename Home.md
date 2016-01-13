@@ -123,7 +123,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * **Motor started to move after moving the wires into a different chip** 
 > * One of the chips (Motor H-bridge 1 and 2) on the Pi burnt out when we had trouble the first time, which was why the motor did not run at first  
 
-* Started machining parts for frame/robot ![Pulley system on Motor](http://i.imgur.com/hMBQnEt.jpg)
+* Started machining parts for frame/robot
 > * Cut out most of the shapes for each individual part
 > * Squared two blocks for the housing for the pulleys (outer structure)
 
