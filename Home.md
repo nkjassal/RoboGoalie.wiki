@@ -60,7 +60,6 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 <figure class="half">
   <img src="http://i.giphy.com/W7dbMS86cEVyw.gif">
   <img src="http://i.giphy.com/wxQCPVNUtfJpC.gif">
-  <figcaption>Caption describing these two images.</figcaption>
 </figure>
 
 ***
@@ -129,9 +128,8 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Decided to use a different camera than one purchased because it has a faster frame rate
 
 <figure class="half">
-	<<img src="http://i.imgur.com/xt9UtMJ.jpg" width="350"/>
-	<img src="http://i.imgur.com/xXeqLLY.jpg" width="350"/>
-        <figcaption>Caption describing these two images.</figcaption>
+  <img src="http://i.imgur.com/xt9UtMJ.jpg" width="300"/>
+  <img src="http://i.imgur.com/xXeqLLY.jpg" width="300"/>
 </figure>
 
 ***
