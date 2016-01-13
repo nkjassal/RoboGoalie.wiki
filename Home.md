@@ -108,7 +108,9 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 
 <img align="right" src="http://i.imgur.com/wRLIVKp.jpg" width=300>
 
-![Imgur](http://i.imgur.com/puPQo31.gifv)
+<span align="center">
+  <img src="http://i.imgur.com/puPQo31.gif" width=610>
+</span>
 
 * Still trying to get the motor code to work on the Raspberry Pi
 > * Pi recognizes the HAT, but motor does not work
