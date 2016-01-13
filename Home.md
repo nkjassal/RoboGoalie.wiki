@@ -141,6 +141,8 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 ***
 ### Day 3: Wednesday, January 13
 
+<img align="right" src="" width=300>
+* Continued machining parts
 ***
 
 ### Day 4: Thursday, January 14
