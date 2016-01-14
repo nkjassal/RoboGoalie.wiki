@@ -156,7 +156,11 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Decode said data
 > * How to send this to the motor controller  
 
+* Motor controller on the shield burnt out because we tried to use a motor that required 4A while the HAT was only rated for 1.2A
+* Received new chips that, when used together, can drive a stepper motor
 
+* Motor Action Goals:
+> * Create new circuit using the new chips to control the motor
 
 ***
 
