@@ -149,10 +149,11 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 > * Camera mount assembly
 
 * Camera is operational and data can be transferred via ethernet (insignificant timing delays)
+
 * Action Goals for the day:
-> Determine what exactly needs to be sent to the Pi
-> Decode said data
-> How to send this to the motor controller  
+> * Determine what exactly needs to be sent to the Pi
+> * Decode said data
+> * How to send this to the motor controller  
 
 
 
