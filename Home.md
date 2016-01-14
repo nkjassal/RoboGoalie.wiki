@@ -55,12 +55,21 @@ https://github.com/nkjassal/RoboGoalie
 
 #### Technical Design
 
-Here is the goal of our initial vision code. We want to be able to detect the different pucks, which are represented by different colored circles. Based on the position of the incoming "pucks" our robot goalie will predict the trajectory of the pucks and react accordingly to block the puck from the goal.
+##### Mechanics for the Robot
+
+The system consists of a linear slide rail with a sliding carriage attached to a timing belt. The timing belt runs around a pulley system (two individual pulleys) at either end of the rail. This is driven by a stepper motor, chosen for its ability to run in two directions quickly and accurately. As the motor runs, the driving pulley and the idler pulley both spin, pulling the carriage along with it, ultimately moving the robot side-to-side.
+
+The paddle is powered by a push-pull solenoid. It is supported by two guide rails that slide in and out along with the solenoid as the paddle is pushed forward. The paddle itself hangs below the linear slide rail to allow space for the puck to pass under the whole robot, in case the player wins.
+
+##### Computer Vision
+Here is the goal of our initial vision code. We want to be able to detect the different pucks, which are represented by different colored circles. The two blue circles represent the "goal" and the location of the frame for the robot. 
 
 <span align="center">
   <img src="http://i.giphy.com/W7dbMS86cEVyw.gif">
   <img src="http://i.giphy.com/wxQCPVNUtfJpC.gif">
 </span>
+
+Based on the position of the incoming "pucks" our robot goalie will predict the trajectory of the pucks and react accordingly to block the puck from the goal.
 
 ***
 
