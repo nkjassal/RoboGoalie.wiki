@@ -168,8 +168,11 @@ Based on the position of the incoming "pucks" our robot goalie will predict the 
 * Motor controller on the shield burnt out because we tried to use a motor that required 4A while the HAT was only rated for 1.2A
 * Received new chips that, when used together, can drive a stepper motor
 
+
+
 * Motor Action Goals:
 > * Create new circuit using the new chips to control the motor
+> * Test proof of concept using new chips and then clean up wiring
 
 ***
 
