@@ -152,7 +152,9 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 * Action Goals for the day: 
 > * Determine what exactly needs to be sent to the Pi
 > * Decode said data
-> * How to send this to the motor controller
+> * How to send this to the motor controller  
+
+
 
 ***
 
