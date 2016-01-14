@@ -9,7 +9,7 @@
 ## A Robotic Air Hockey Opponent
 ### Project Description
 
-This project is a game of air hockey with a human facing off against a robot player. The robot, mounted on top of the air hockey "table", will block and return a puck launched by the human player. Computer vision is utilized to compute the trajectory of the incoming puck in real-time, while a motor-operated paddle deflects the ball.
+This project is a game of air hockey with a human facing off against a robot player. The robot, mounted on top of the air hockey "table," will block and return a puck launched by the human player. Computer vision is utilized to compute the trajectory of the incoming puck in real-time, while a motor-operated paddle deflects the ball.
 
 Our initial design came from the simple idea of having a robot blocking/hitting a ball back to a person. From this, the air hockey idea was elaborated upon and more research was conducted to get the specificities to put the idea into actuality. From our research, one other person has done a similar project using a 3D printer for parts. [http://jjrobots.com/air-hockey-robot-a-3d-printer-hack/] We used this as a good reference on how to implement our own designs.
 
