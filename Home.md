@@ -57,10 +57,10 @@ https://github.com/nkjassal/RoboGoalie
 
 Here is the goal of our initial vision code. We want to be able to detect the different pucks, which are represented by different colored circles. Based on the position of the incoming "pucks" our robot goalie will predict the trajectory of the pucks and react accordingly to block the puck from the goal.
 
-<figure class="half">
+<span align="center">
   <img src="http://i.giphy.com/W7dbMS86cEVyw.gif">
   <img src="http://i.giphy.com/wxQCPVNUtfJpC.gif">
-</figure>
+</span>
 
 ***
 
