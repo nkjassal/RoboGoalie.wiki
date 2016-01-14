@@ -145,7 +145,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 * Continued machining parts; finished the housing and attachments for the robot
 
 * Mechanical Action Goals:
-> * Finish machining parts - drill screw holes
+> * Finish machining parts - drill screw holes and mill solenoid holder
 > * Assembly of frame and robot
 > * Camera mount assembly
 
