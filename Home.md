@@ -143,14 +143,15 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 
 <img align="right" src="http://i.imgur.com/CamqWI9.jpg" width=300>
 * Continued machining parts; finished the housing and attachments for the robot
-* Action Goals for the Rest of the week:
+
+* Mechanical Action Goals:
 > * Finish machining parts - drill screw holes
 > * Assembly of frame and robot
 > * Camera mount assembly
 
 * Camera is operational and data can be transferred via ethernet (insignificant timing delays)
 
-* Action Goals for the day:
+* CV Action Goals:
 > * Determine what exactly needs to be sent to the Pi
 > * Decode said data
 > * How to send this to the motor controller  
