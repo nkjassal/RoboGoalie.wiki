@@ -11,25 +11,25 @@
 
 This project is a game of air hockey with a human facing off against a robot player. The robot, mounted on top of the air hockey "table," will block and return a puck launched by the human player. Computer vision is utilized to compute the trajectory of the incoming puck in real-time, while a motor-operated paddle deflects the ball.
 
-Our initial design came from the simple idea of having a robot blocking/hitting a ball back to a person. From this, the air hockey idea was elaborated upon and more research was conducted to get the specificities to put the idea into actuality. From our research, one other person has done a similar project using a 3D printer for parts. [http://jjrobots.com/air-hockey-robot-a-3d-printer-hack/] We used this as a good reference on how to implement our own designs.
+Our initial design came from the simple idea of having a robot blocking/hitting a ball back to a person. From this, the air hockey idea was elaborated upon and more research was conducted to get the specificities to put the idea into actuality. From our research, [one other](http://jjrobots.com/air-hockey-robot-a-3d-printer-hack/) person has done a similar project using a 3D printer for parts.  We used this as a good reference on how to implement our own designs.
 
 # Table of Contents
-1. [Parts List](##Parts List)
-2. [Project Design](##Project Design)
-3. [Technical Design](###Technical Design)
-4. [Mechanics](###Mechanics for the Robot)
-5. [Code](##Code)
-6. [Computer Vision](####"Computer Vision (CV)")
-7. [Motor Control](####"Motor Control (MC)")
-8. [Safety](####Safety Control)
-9. [Build Week 2016](#Build Week 2016 Progress)
-10. [Day 0](##"Day 0: Sunday, January 10")
-11. [Day 1](##"Day 1: Monday, January 11")
-12. [Day 2](##"Day 2: Tuesday, January 12")
-13. [Day 3](##"Day 3: Wednesday, January 13")
-14. [Day 4](##"Day 4: Thursday, January 14")
-15. [Day 5](##"Day 5: Friday, January 15")
-16. [Build 18 Info](#Build18 Information)
+1. [Parts List](https://github.com/nkjassal/RoboGoalie/wiki#parts-list)
+2. [Project Design](https://github.com/nkjassal/RoboGoalie/wiki#project-design)
+  3. [Technical Design](https://github.com/nkjassal/RoboGoalie/wiki#technical-design)
+    4. [Mechanics](https://github.com/nkjassal/RoboGoalie/wiki#mechanics-for-the-robot)
+  5. [Code](https://github.com/nkjassal/RoboGoalie/wiki#code)
+    6. [Computer Vision](https://github.com/nkjassal/RoboGoalie/wiki#computer-vision-cv)
+    7. [Motor Control](https://github.com/nkjassal/RoboGoalie/wiki#motor-control-mc)
+    8. [Safety](https://github.com/nkjassal/RoboGoalie/wiki#safety)
+9. [Build Week 2016](https://github.com/nkjassal/RoboGoalie/wiki#build-week-2016-progress)
+  10. [Day 0](https://github.com/nkjassal/RoboGoalie/wiki#day-0-sunday-january-10)
+  11. [Day 1](https://github.com/nkjassal/RoboGoalie/wiki#day-1-monday-january-11)
+  12. [Day 2](https://github.com/nkjassal/RoboGoalie/wiki#day-2-tuesday-january-12)
+  13. [Day 3](https://github.com/nkjassal/RoboGoalie/wiki#day-3-wednesday-january-13)
+  14. [Day 4](https://github.com/nkjassal/RoboGoalie/wiki#day-4-thursday-january-14)
+  15. [Day 5](https://github.com/nkjassal/RoboGoalie/wiki#day-5-friday-january-15)
+16. [Build 18 Info](https://github.com/nkjassal/RoboGoalie/wiki#build18-information)
 
 ### Parts List
 
