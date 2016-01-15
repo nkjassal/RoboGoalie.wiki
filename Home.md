@@ -139,6 +139,7 @@ In any case deemed unsafe for operation, the motor controller sends a command to
 </div>
 
 * Still trying to get the motor code to work on the Raspberry Pi
+
 > * Pi recognizes the HAT, but motor does not work
 > * Trying to run different code to make the motor run
 > * Motor started to make sounds after running example code that was provided by Adafruit
