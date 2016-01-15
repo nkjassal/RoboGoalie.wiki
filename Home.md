@@ -21,7 +21,7 @@ Our initial design came from the simple idea of having a robot blocking/hitting 
   5. [Code](https://github.com/nkjassal/RoboGoalie/wiki#code)
     6. [Computer Vision](https://github.com/nkjassal/RoboGoalie/wiki#computer-vision-cv)
     7. [Motor Control](https://github.com/nkjassal/RoboGoalie/wiki#motor-control-mc)
-    8. [Safety](https://github.com/nkjassal/RoboGoalie/wiki#safety)
+    8. [Safety](https://github.com/nkjassal/RoboGoalie/wiki#safety-control)
 9. [Build Week 2016](https://github.com/nkjassal/RoboGoalie/wiki#build-week-2016-progress)
   10. [Day 0](https://github.com/nkjassal/RoboGoalie/wiki#day-0-sunday-january-10)
   11. [Day 1](https://github.com/nkjassal/RoboGoalie/wiki#day-1-monday-january-11)
