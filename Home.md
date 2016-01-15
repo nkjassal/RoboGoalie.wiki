@@ -13,6 +13,24 @@ This project is a game of air hockey with a human facing off against a robot pla
 
 Our initial design came from the simple idea of having a robot blocking/hitting a ball back to a person. From this, the air hockey idea was elaborated upon and more research was conducted to get the specificities to put the idea into actuality. From our research, one other person has done a similar project using a 3D printer for parts. [http://jjrobots.com/air-hockey-robot-a-3d-printer-hack/] We used this as a good reference on how to implement our own designs.
 
+# Table of Contents
+1. [Parts List](##Parts List)
+2. [Project Design](##Project Design)
+3. [Technical Design](###Technical Design)
+4. [Mechanics](###Mechanics for the Robot)
+5. [Code](##Code)
+6. [Computer Vision](####"Computer Vision (CV)")
+7. [Motor Control](####"Motor Control (MC)")
+8. [Safety](####Safety Control)
+9. [Build Week 2016](#Build Week 2016 Progress)
+10. [Day 0](##"Day 0: Sunday, January 10")
+11. [Day 1](##"Day 1: Monday, January 11")
+12. [Day 2](##"Day 2: Tuesday, January 12")
+13. [Day 3](##"Day 3: Wednesday, January 13")
+14. [Day 4](##"Day 4: Thursday, January 14")
+15. [Day 5](##"Day 5: Friday, January 15")
+16. [Build 18 Info](#Build18 Information)
+
 ### Parts List
 
 | Part | Description | Quantity | Price per Unit ($) | Total Price ($) |
@@ -77,7 +95,7 @@ Based on the position of the incoming "pucks" our robot goalie will predict the 
 ##### Motor Control (MC)
 
 
-##### Safety
+##### Safety Control
 
 Both the CV and MC codes have built in security controls to ensure the safety of the motor. Since the motor is such an important part in our project, and has the ability to easily burn out if it moves outside certain bounds, we had to create code that sends commands to the motor controller to shut off the motor when a situation deemed unsafe occurs.
 
