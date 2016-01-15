@@ -160,8 +160,6 @@ Based on the position of the incoming "pucks" our robot goalie will predict the 
 
 * Camera is operational and data can be transferred via ethernet (insignificant timing delays)
 
-<img align="right" src="http://i.imgur.com/2ZA4HCh.jpg" height="300">
-
 * CV Action Goals:
 > * Determine what exactly needs to be sent to the Pi
 > * Decode said data
@@ -173,6 +171,8 @@ Based on the position of the incoming "pucks" our robot goalie will predict the 
 * Motor Action Goals:
 > * Create new circuit using the new chips to control the motor
 > * Test proof of concept using new chips and then clean up wiring
+
+
 
 ***
 
