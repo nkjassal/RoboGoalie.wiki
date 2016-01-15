@@ -144,11 +144,11 @@ In any case deemed unsafe for operation, the motor controller sends a command to
 > * **Motor started to move after moving the wires into a different chip** 
 > * One of the chips (Motor H-bridge 1 and 2) on the Pi burnt out when we had trouble the first time, which was why the motor did not run at first  
 
+<img align="right" src="http://i.imgur.com/qBtGA7g.jpg" width="300">
+
 * Started machining parts for frame/robot
 > * Cut out most of the shapes for each individual part
 > * Squared two blocks for the housing for the pulleys (outer structure)
-
-<img align="right" src="http://i.imgur.com/qBtGA7g.jpg" width="300">
 
 * Still working on getting the camera code to operate properly 
 > * Camera is operational, however it does not run when in Open CV 
