@@ -90,7 +90,7 @@ Here is the goal of our initial vision code. We want to be able to detect the di
   <img src="http://i.giphy.com/wxQCPVNUtfJpC.gif">
 </span>
 
-Based on the position of the incoming "pucks" our robot goalie will predict the trajectory of the pucks and react accordingly to block the puck from the goal.
+Based on the position of the incoming "pucks" our robot goalie predicts the trajectory of the pucks and reacts accordingly to block the puck from the goal.
 
 ##### Motor Control (MC)
 
@@ -172,7 +172,7 @@ In any case deemed unsafe for operation, the motor controller sends a command to
 > * Squared two blocks for the housing for the pulleys (outer structure)
 
 * Still working on getting the camera code to operate properly 
-> * Camera is operational, however it does not run when in Open CV 
+> * Camera is operational, however it does not run when in OpenCV 
 > * Decided to use a different camera than one purchased because it has a faster frame rate
 
 * Setup communication between Pi and computer through Ethernet using Python's socket library
@@ -225,11 +225,11 @@ In any case deemed unsafe for operation, the motor controller sends a command to
 > * Solenoid successfully inserted into overall circuit
 
 * Motor Control (MC) and Computer Vision (CV) code was updated to include a number of safety checks to ensure that the motor is unharmed while in operation
-> * Number of redundant checks to make sure robot does not go out of bounds or hit the edges of the access edge
+> * Number of redundant checks to make sure robot does not go out of bounds or hit the edges of the axis of movement
 
 * In any case deemed unsafe, motor controller is sent a command to kill the motor, ceasing movement
 > * Specific Examples:
-> * CV: If robot is within certain distance from access edges
+> * CV: If robot is within certain distance from axis of motion
 > * CV: If robot is sent command to move distance over a set threshold (at one time)
 > * MC: Redundancy check if number of steps for the motor is out of bounds from set threshold
 
