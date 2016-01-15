@@ -137,12 +137,14 @@ In any case deemed unsafe for operation, the motor controller sends a command to
 <div align="center">
   <img href="https://imgflip.com/gif/x9m6j"><img src="https://i.imgflip.com/x9m6j.gif">
 </div>
+
 * Still trying to get the motor code to work on the Raspberry Pi
 > * Pi recognizes the HAT, but motor does not work
 > * Trying to run different code to make the motor run
 > * Motor started to make sounds after running example code that was provided by Adafruit
 > * **Motor started to move after moving the wires into a different chip** 
 > * One of the chips (Motor H-bridge 1 and 2) on the Pi burnt out when we had trouble the first time, which was why the motor did not run at first  
+
 
 <img align="right" src="http://i.imgur.com/qBtGA7g.jpg" width="300">
 
