@@ -61,7 +61,10 @@ The system consists of a linear slide rail with a sliding carriage attached to a
 
 The paddle is powered by a push-pull solenoid. It is supported by two guide rails that slide in and out along with the solenoid as the paddle is pushed forward. The paddle itself hangs below the linear slide rail to allow space for the puck to pass under the whole robot, in case the player wins.
 
-##### Computer Vision
+#### Code
+
+##### Computer Vision (CV)
+
 Here is the goal of our initial vision code. We want to be able to detect the different pucks, which are represented by different colored circles. The two blue circles represent the "goal" and the location of the frame for the robot. 
 
 <span align="center">
@@ -70,6 +73,15 @@ Here is the goal of our initial vision code. We want to be able to detect the di
 </span>
 
 Based on the position of the incoming "pucks" our robot goalie will predict the trajectory of the pucks and react accordingly to block the puck from the goal.
+
+##### Motor Control (MC)
+
+
+##### Safety
+
+Both the CV and MC codes have built in security controls to ensure the safety of the motor. Since the motor is such an important part in our project, and has the ability to easily burn out if it moves outside certain bounds, we had to create code that sends commands to the motor controller to shut off the motor when a situation deemed unsafe occurs.
+
+In any case deemed unsafe for operation, the motor controller sends a command to cut the motor to cease movement momentarily, until the next command overrides the previous stop.  Mostly, the code centers around out of bound movements, such as if the robot moves within a certain distance from the edges of the rail or if the command to move is over a preset threshold. This makes sure that the robot does not hit the edges of the rail, go over this distance, or move too much that would overheat and ultimately burn out the motor.
 
 ***
 
@@ -136,8 +148,10 @@ Based on the position of the incoming "pucks" our robot goalie will predict the 
 > * Cut out most of the shapes for each individual part
 > * Squared two blocks for the housing for the pulleys (outer structure)
 
+<img align="right" src="http://i.imgur.com/qBtGA7g.jpg" width="300">
+
 * Still working on getting the camera code to operate properly 
-> * Camera is operational, however it does not run when in Open CV <img src="http://i.imgur.com/qBtGA7g.jpg" width="300">
+> * Camera is operational, however it does not run when in Open CV 
 > * Decided to use a different camera than one purchased because it has a faster frame rate
 
 * Setup communication between Pi and computer through Ethernet using Python's socket library
@@ -160,6 +174,8 @@ Based on the position of the incoming "pucks" our robot goalie will predict the 
 
 * Camera is operational and data can be transferred via ethernet (insignificant timing delays)
 
+<img align="right" src="http://i.imgur.com/AFUsx83.jpg" height="300">
+
 * CV Action Goals:
 > * Determine what exactly needs to be sent to the Pi
 > * Decode said data
@@ -171,7 +187,7 @@ Based on the position of the incoming "pucks" our robot goalie will predict the 
 * Motor Action Goals:
 > * Create new circuit using the new chips to control the motor
 > * Test proof of concept using new chips and then clean up wiring
-
+> * DID NOT WORK: burnt out some diodes in the circuit
 
 
 ***
@@ -179,6 +195,22 @@ Based on the position of the incoming "pucks" our robot goalie will predict the 
 ### Day 4: Thursday, January 14
 
 * Motor successfully works!!
+> * Wired new motor controller (L289 Breakout Board from Keyes)
+> * Decided to use smaller (backup) motor that was bought because the smaller one draws less current that will not burn out the diodes on the motor controller
+
+<img align="right" src="http://i.imgur.com/pZuyIeJ.jpg" width="250">
+
+* Soldered relay that will drive the solenoid
+> * Solenoid successfully inserted into overall circuit
+
+* Motor Control (MC) and Computer Vision (CV) code was updated to include a number of safety checks to ensure that the motor is unharmed while in operation
+> * Number of redundant checks to make sure robot does not go out of bounds or hit the edges of the access edge
+
+* In any case deemed unsafe, motor controller is sent a command to kill the motor, ceasing movement
+> * Specific Examples:
+> * CV: If robot is within certain distance from access edges
+> * CV: If robot is sent command to move distance over a set threshold (at one time)
+> * MC: Redundancy check if number of steps for the motor is out of bounds from set threshold
 
 ***
 
