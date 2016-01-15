@@ -145,7 +145,7 @@ In any case deemed unsafe for operation, the motor controller sends a command to
 ***
 ### Day 2: Tuesday, January 12
 
-**Like a phoenix, the Pi that supposedly burnt out has resurrected and still somewhat works.**
+**The previously burnt out pi now runs at acceptable idling temperatures (reason unknown).**
 
 <figure class="half">
   <img src="http://i.imgur.com/VsnNFAH.jpg" width=300>
