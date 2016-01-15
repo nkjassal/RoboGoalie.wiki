@@ -145,7 +145,7 @@ In any case deemed unsafe for operation, the motor controller sends a command to
 ***
 ### Day 2: Tuesday, January 12
 
-**The previously burnt out pi now runs at acceptable idling temperatures (reason unknown).**
+**The previously burnt out Pi now runs at acceptable idling temperatures (reason unknown).**
 
 <figure class="half">
   <img src="http://i.imgur.com/VsnNFAH.jpg" width=300>
@@ -237,6 +237,7 @@ In any case deemed unsafe for operation, the motor controller sends a command to
 
 ### Day 5: Friday, January 15
 
+* Finished 
 
 ***
 
